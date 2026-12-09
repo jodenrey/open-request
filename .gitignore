@@ -1,0 +1,15 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated exports and temporary export files
+/open_requests.csv
+/.open_requests.csv.*.tmp
+
+# macOS metadata
+.DS_Store
